@@ -1,70 +1,174 @@
-# 🧙‍♂️ HogwartsMagic Bot
+# 🧙‍♂️ HogwartsMagic
 
-Welcome to HogwartsMagic Bot, your magical companion for all things enchanting and mystical! 🌟
+<img src="https://i.ibb.co/56HZsB2/Picsart-24-04-03-09-40-36-822.png" alt="Sorting Hat">
 
-![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-blue.svg) ![Platform: Telegram](https://img.shields.io/badge/Platform-Telegram-blueviolet.svg) ![Magic Level: Over 9000](https://img.shields.io/badge/Magic_Level-Over_9000-yellowgreen.svg)
+### Your Hogwarts story starts in a Telegram chat.
 
-<div align="center">
-  <img src="https://i.ibb.co/56HZsB2/Picsart-24-04-03-09-40-36-822.png" alt="Sorting Hat">
-</div>
+Join a House, solve a mystery, brew your own potions, raise a magical companion and challenge your friends. Spend your Sickles on things you can collect, use and make part of your adventures.
 
-## Features
+**[🪄 Start the Bot](https://t.me/MysticWizardBot)** · **[🏰 Add to Your Group](https://t.me/MysticWizardBot?startgroup=true)** · **[💬 Join the Community](https://t.me/+lDJWQvnBGk4xYjll)**
 
-- 🏰 **Sorting**: Sort users into Hogwarts Houses with the /sortme command.
-- 📰 **Daily Prophet**: Stay updated with the latest news from the wizarding world with /dailyprophet.
-- 📚 **Wizard's Grimoire**: Discover the spells, magical creatures, books, and movies of the Harry Potter universe.
-- 📜 **Enchanted Diary**: Share your magical adventures in the Enchanted Magical Diary with /postdairy.
-- 🔒 **Admin Magic**: Admins can manage users and maintain harmony in the community with commands like /ban, /unban, /mute, and /unmute.
+---
 
+## ✨ Your first few minutes
 
-![Harry Potter](https://img.shields.io/badge/Harry-Potter-%23005C94)
-![Magic](https://img.shields.io/badge/Magic-Exists-%23FFC500)
-![Platform](https://img.shields.io/badge/Platform-Hogwarts-%23008000)
+1. **Open the bot** and send `/start`.
+2. **Find your House** with `/sortme` in a group, or try `/sortme choose`.
+3. **Collect your first Sickles** with `/daily` and try a shift with `/work`.
+4. **Enter a story** with `/hogwarts`, or visit `/hogsmeade` to explore the shops.
+5. **Need a little direction?** Open `/guide` or ask `/heyy what should I do first?`.
 
-## Commands
+Most activities have buttons to guide you. You can explore on your own in private chat; House competitions, trading and multiplayer challenges bring your group into the adventure.
 
-### Sorting
-- `/sortme`: Sorts users into Hogwarts Houses.
-- `/sortme{HouseName}`: Allows users to sort into their favorite house.
+## 🏰 Living Hogwarts
 
-### Information
-- `/students`: Displays a list of all members in the group and their respective houses.
-- `/muggles`: Shows a list of users not yet sorted and House-elves (bots) in the group.
-- `/spells {spell name}`: Provides details about a specific spell.
-- `/magicalcreatures {creature name}`: Gives information about magical creatures.
-- `/book {Harry Potter book name}`: Shows information about a Harry Potter book.
-- `/movie {Harry Potter movie name}`: Displays information about a Harry Potter movie.
-- `/potion {potion name}`: Provides information about a potion.
+*A torn letter arrives. A student is missing. Somewhere on the third floor, a door is whispering.*
 
-### Interaction
-- `/heyy {Prompt}`: Allows users to ask questions and receive answers based on Wizarding World knowledge.
-- `/afk`: Indicates when a user is away from the keyboard.
-- `/magicaldairy {page}`: Shows entries from the Enchanted Magical Diary.
-- `/editdairy {code} {edit content}`: Allows users to edit their diary entries.
-- `/deletedairy {code}`: Enables users to delete their diary entries.
+Open `/hogwarts` to begin **The Whispering Corridor**, a mystery that takes you through the Library, Greenhouse and Third Floor.
 
-### Admin Commands
-- `/ban`, `/unban`: Bans or unbans users from the group.
-- `/mute`, `/unmute`: Mutes or unmutes users.
-- `/ban x(m/h/d)`, `/mute x(m/h/d)`: Temporarily bans or mutes users for a specified duration.
+- **Prepare your approach.** Pack up to three tools and one companion.
+- **Follow the evidence.** Question a portrait, uncover a passage or investigate with your pet.
+- **Put your collection to work.** The gear you bring opens different ways through the story.
+- **Choose what happens next.** Discover three endings, with contacts and routes that carry into later playthroughs.
+- **Bring a friend.** In a group, friends can contribute clues without everyone being online together.
+- **Return when you like.** Your progress waits for you. `/journal` keeps your discoveries and offers a next-step hint.
 
-## Usage
+You can finish the mystery without buying special equipment. Replays offer alternate approaches and changing inscriptions within the same chapter.
 
-1. **Invite HogwartsMagic Bot to your Telegram group.**
-2. **Use the provided commands to interact with the bot and explore the magical world of Harry Potter!**
+### 🎒 What can your items actually do?
 
-## Wiki Integration
+| Bring this | Try this in the story |
+|---|---|
+| 🗺 Marauder’s Map | Discover a hidden route to the chamber |
+| 🧥 Invisibility Cloak | Slip past the corridor patrol |
+| 👂 Extendable Ears | Listen through the locked door |
+| 🕯 Hand of Glory | Reveal writing hidden in cursed darkness |
+| 🧹 Nimbus 2000 | Recover a witness note from the greenhouse roof |
+| 🐈 Cat | Scout a narrow duct for evidence |
+| 🦉 Owl | Fetch a letter that helps your investigation |
+| 🍵 Polyjuice Vial | Pass the patrol in disguise |
 
-For more in-depth information about the Harry Potter universe, visit our [Wiki](https://github.com/TraxDinosaur/MysticWizardBot/wiki)!
+**Use the story’s labelled buttons for these actions.** They tell you when a potion or ingredient will be consumed. `/use` handles an item’s usual effects outside the story.
 
-## Disclaimer
+Explore the full list with `/guide worlditems`.
 
-This bot is not affiliated with or endorsed by J.K. Rowling, Warner Bros, or any associated parties. It is purely created for entertainment purposes within the Telegram platform.
+## 🏡 A home worth coming back to
 
-## License
+Own a Cottage, Penthouse or Manor? Open `/home` and give it a purpose.
 
-API-Prexy is licensed under the [CC BY-SA 4.0 License](LICENSE), granting you the freedom to wield its powers in your own enchantments.
+| Room | What it lets you do |
+|---|---|
+| 📓 Investigation desk | Connect evidence and witness testimony to uncover a hidden origin |
+| 🧪 Potion workshop | Prepare the story antidote using one Dittany Leaf |
+| 🐾 Creature room | Let your packed companion help find a witness note |
+| 🍺 Drawing room | Host Ada after a case and hear more of her story over Butterbeer |
 
-## Credits
+Rooms are permanent purchases with no upkeep fees. Each room explains when it can help, and you confirm the cost before building.
 
-This bot was created by TraxDinosaur and is powered by the magical enchantments of the Wizarding World!
+## 🌿 Grow, brew and explore
+
+There is plenty to do between investigations.
+
+**Grow your ingredients.** Visit `/greenhouse` to plant seeds, water your pots and harvest. Watch for changing weather and Golden Blooms.
+
+**Make your own potions.** Open `/cauldron` to see recipes and start brewing. Stir your brew, try a catalyst and discover what you can make from your harvest.
+
+**Care for a companion.** Use `/pet` to choose a pet, feed it and build your bond. Send it on an `/explore` expedition for discoveries and supplies.
+
+**Enter the Forbidden Forest.** Bring a Wand and open `/forest` for a solo adventure with encounters, treasure and choices about when to press on or leave.
+
+## 🪙 Make something of your Sickles
+
+Earn through daily rewards, work, quests and games, then choose how to spend your in-game currency.
+
+| You want to… | Open… |
+|---|---|
+| Browse sweets, gear, pets, ingredients and estates | `/hogsmeade` |
+| Check what you own | `/bag` |
+| Understand an item before buying | `/shopinfo <item>` |
+| See today’s missions | `/quests` |
+| Visit your Gringotts vault | `/bank` |
+| Explore lockbox deposits | `/fd` |
+| Buy or sell Goblin Market shares | `/invest` |
+| Collect Chocolate Frog cards | `/cards` |
+| See your title, level and collection progress | `/profile` and `/achievements` |
+| Try the daily Goblet spin | `/spin` |
+
+Use `/buy`, `/sell` and `/use` for items. Check the cost, effect or risk shown before confirming a purchase or game.
+
+## 🤝 Better with your House
+
+Get sorted into **Gryffindor, Hufflepuff, Ravenclaw or Slytherin**, then follow your group’s House Cup with `/housepoints`.
+
+- **Quiz together:** `/trivia` opens quizzes, categories and challenge options.
+- **Challenge a friend:** `/triviaduel` puts your knowledge head to head; `/duel` offers tactical spell clashes.
+- **Face a boss:** join a group `/raid`.
+- **Join a race or jackpot:** explore `/race` and `/lotto`.
+- **Share your collection:** exchange items or duplicate cards with `/trade`.
+- **Be generous:** send Sickles with `/gift` or open a group chest with `/drop`.
+- **Follow the competition:** check `/leaderboard`, `/season` and `/halloffame`.
+
+For Living Hogwarts co-op, start your case in a group and let friends tap **Contribute a clue** on your story panel. Up to three friends can help, once each, in the same group topic. Your character’s purchases and ending remain your choice.
+
+Seasonal celebrations also bring special activities and collectibles. Check `/yule` for the Christmas 2026 celebration.
+
+## 🧙 A wizard you can talk to
+
+Ask a question with `/heyy`, reply to the bot, or chat with it privately.
+
+Try:
+
+> `/heyy I am stuck in the corridor. Give me a hint without spoiling the answer.`
+>
+> `/heyy What can I do with my Invisibility Cloak?`
+>
+> `/heyy How do I grow ingredients and brew a potion?`
+
+The AI wizard can use your current Living Hogwarts progress to help you find your next step. You still make the choices using the game’s buttons.
+
+You can also explore different personalities with `/aimode`, ask about a picture, or request a group conversation recap with `/recap`.
+
+## 📚 Explore the Wizarding World
+
+Look up a favourite spell, creature, potion or character whenever curiosity strikes.
+
+| Discover | Example |
+|---|---|
+| Spells | `/spells accio` |
+| Magical creatures | `/magicalcreatures hippogriff` |
+| Potion lore | `/potion polyjuice` |
+| Characters | `/character Hermione Granger` |
+| Patronus forms | `/patronus stag` |
+| Books and films | `/bookslist` · `/movieslist` |
+| Wizarding news | `/dailyprophet` |
+
+Want to create something? Try `/genimage` for an image, `/gen` for a wizarding-style name logo, `/text` for a stylised name sticker, or `/poem` for a poem.
+
+## 🛡 For group admins
+
+HogwartsMagic can also help look after your community. Give the bot the relevant admin permissions for the actions you want it to handle.
+
+- **Welcome and rules:** `/setwelcome`, `/setrules`, `/rules`.
+- **Member management:** `/warn`, `/mute`, `/unmute`, `/ban`, `/unban`.
+- **Chat housekeeping:** `/purge`, `/del`, `/pin`, `/lock`, `/unlock`.
+- **Group preferences:** `/settings`.
+
+Open `/help` for the command details and available options.
+
+## 💡 Find your next step
+
+| Need help with… | Command |
+|---|---|
+| Getting started | `/guide` |
+| Your Hogwarts adventure | `/guide hogwarts` |
+| Story clues and your next move | `/journal` |
+| Using your collection in a story | `/guide worlditems` |
+| Furnishing your home | `/guide home` |
+| Playing a story with friends | `/guide team` |
+| Potions and farming | `/guide potions` |
+| Pets and Forest adventures | `/guide pets` |
+| Finding a command | `/help` |
+
+**[Open HogwartsMagic](https://t.me/MysticWizardBot)** or **[join the community](https://t.me/+lDJWQvnBGk4xYjll)** to share feedback and get help.
+
+*Created by [TraxDinosaur](https://github.com/TraxDinosaur).*
